@@ -2,7 +2,7 @@
 
 ## 1. Cartographie de l'écosystème
 
-<img width="500" height="500" alt="ecosysteme-modaline" src="https://github.com/user-attachments/assets/f39bffdd-9722-4c06-ab9d-b08894ac2af1" />
+<img width="600" height="600" alt="ecosysteme-modaline" src="https://github.com/user-attachments/assets/f39bffdd-9722-4c06-ab9d-b08894ac2af1" />
 
 
 ## 2. Parties prenantes
