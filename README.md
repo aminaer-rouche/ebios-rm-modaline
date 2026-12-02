@@ -18,11 +18,11 @@ Les 5 ateliers EBIOS RM, avec les échelles de cotation (gravité et vraisemblan
 
 | Atelier | Contenu | Statut |
 |---|---|---|
-| 1 | Cadrage et socle de sécurité | ✅ Brouillon rédigé |
-| 2 | Sources de risque | ✅ Brouillon rédigé |
-| 3 | Scénarios stratégiques | ✅ Brouillon rédigé |
-| 4 | Scénarios opérationnels (MITRE ATT&CK) | ✅ Brouillon rédigé |
-| 5 | Traitement du risque | ✅ Brouillon rédigé |
+| 1 | Cadrage et socle de sécurité | ✅ Terminé |
+| 2 | Sources de risque | ✅ Terminé |
+| 3 | Scénarios stratégiques | 🔄 Schéma de l'écosystème à ajouter |
+| 4 | Scénarios opérationnels (MITRE ATT&CK) | 🔄 Identifiants ATT&CK à vérifier |
+| 5 | Traitement du risque | ✅ Terminé |
 
 ## Structure du dépôt
 
