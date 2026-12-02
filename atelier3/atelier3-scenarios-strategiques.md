@@ -2,7 +2,7 @@
 
 ## 1. Cartographie de l'écosystème
 
-_À compléter par un schéma (image dans ce dossier) : ModaLine au centre, les parties prenantes ci-dessous autour, avec le niveau de menace en couleur (rouge, orange, vert)._
+
 
 ## 2. Parties prenantes
 
